@@ -1,0 +1,556 @@
+[
+ {
+  "id": "s01",
+  "title": "Tank to paint booth",
+  "start": 0,
+  "dur": 27.572250000000004,
+  "caps": [
+   {
+    "a": 0.55,
+    "b": 4.8209583333333335,
+    "text": "This is your shop, and this film runs your air line, one step at a time."
+   },
+   {
+    "a": 5.240958333333333,
+    "b": 9.009666666666668,
+    "text": "Air leaves the tank, and a short hose takes it to the blue line."
+   },
+   {
+    "a": 9.429666666666668,
+    "b": 14.698708333333334,
+    "text": "The blue line goes up the studs, across one ceiling joist, and down the far wall."
+   },
+   {
+    "a": 15.118708333333334,
+    "b": 22.53004166666667,
+    "text": "There, it goes through your three filters. Then your yellow hose follows the wall, up to a reel above the garage door."
+   },
+   {
+    "a": 22.95004166666667,
+    "b": 26.822250000000004,
+    "text": "The reel hose goes out the side of the building, to your paint booth."
+   }
+  ]
+ },
+ {
+  "id": "s02",
+  "title": "Your parts",
+  "start": 27.572250000000004,
+  "dur": 43.29550000000001,
+  "caps": [
+   {
+    "a": 0.5500000000000007,
+    "b": 2.454458333333334,
+    "text": "These are your parts, on your table."
+   },
+   {
+    "a": 2.8744583333333367,
+    "b": 8.689166666666669,
+    "text": "Blue MaxLine tubing. Yellow hose. Three THB filters. And the outlet blocks."
+   },
+   {
+    "a": 9.109166666666674,
+    "b": 12.880958333333341,
+    "text": "The fittings and the six foot hose are the ones you bought at Lowe's."
+   },
+   {
+    "a": 13.300958333333341,
+    "b": 23.456208333333343,
+    "text": "From Amazon, you have an air regulator, a gauge, a brass plug, and a brass nipple. They go at the tank. The only thing left to buy is the hose reel."
+   },
+   {
+    "a": 23.876208333333345,
+    "b": 34.309791666666676,
+    "text": "Your filters have three eighths ports, and your fittings match. The stainless nipple and this brass bushing go on the first filter. The small adapter goes on the dryer."
+   },
+   {
+    "a": 34.72979166666668,
+    "b": 42.54550000000001,
+    "text": "Before you order the reel, ask the seller for the inlet size. You want quarter inch threads, to match your hose, and your fittings."
+   }
+  ]
+ },
+ {
+  "id": "s03",
+  "title": "The pressure limit",
+  "start": 70.86775000000002,
+  "dur": 44.50958333333334,
+  "caps": [
+   {
+    "a": 0.5499999999999972,
+    "b": 8.98945833333333,
+    "text": "One limit first. Your tank fills to 175 P S I. Your document rates the first filter for 145."
+   },
+   {
+    "a": 9.409458333333333,
+    "b": 21.092916666666667,
+    "text": "Part B of your document lowers the switch to 140. But those steps came from another model. The manual for your compressor says this switch is not adjustable. So leave it alone."
+   },
+   {
+    "a": 21.51291666666667,
+    "b": 29.44154166666667,
+    "text": "Control it instead. Your Speedaire regulator goes right at the tank valve. The tank still fills to 175."
+   },
+   {
+    "a": 29.861541666666668,
+    "b": 35.76533333333333,
+    "text": "The regulator lets only 120 through, to the hose, the blue line, and the filters."
+   },
+   {
+    "a": 36.18533333333333,
+    "b": 43.75958333333333,
+    "text": "So the compressor can stay on auto, with the valve open. This regulator is rated for 300 on the tank side."
+   }
+  ]
+ },
+ {
+  "id": "s04",
+  "title": "Make it safe",
+  "start": 115.37733333333335,
+  "dur": 10.122708333333335,
+  "caps": [
+   {
+    "a": 0.5499999999999972,
+    "b": 4.94508333333333,
+    "text": "Start safe. Turn the compressor off at the lever, and turn off its breaker."
+   },
+   {
+    "a": 5.365083333333331,
+    "b": 9.372708333333332,
+    "text": "Then open the drain under the tank, until the gauge reads zero."
+   }
+  ]
+ },
+ {
+  "id": "s05",
+  "title": "On the pallet",
+  "start": 125.50004166666669,
+  "dur": 22.08008333333329,
+  "caps": [
+   {
+    "a": 0.5499999999999972,
+    "b": 2.4672499999999973,
+    "text": "You are keeping the tank on its pallet."
+   },
+   {
+    "a": 2.8872499999999803,
+    "b": 9.09824999999998,
+    "text": "Know this first. Ingersoll Rand says, never run it that way. It is heavy at the top, and it shakes."
+   },
+   {
+    "a": 9.51824999999998,
+    "b": 17.303666666666647,
+    "text": "So before every start, push on it by hand. If it rocks, do not run it. Check that every foot is bolted down tight."
+   },
+   {
+    "a": 17.72366666666663,
+    "b": 21.3300833333333,
+    "text": "Keep it at least 15 inches from the walls, so it can cool."
+   }
+  ]
+ },
+ {
+  "id": "s06",
+  "title": "At the tank valve",
+  "start": 147.58012499999998,
+  "dur": 28.414041666666662,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 5.608833333333345,
+    "text": "Now the tank valve. On every pipe thread, use two wraps of tape, then pipe sealant."
+   },
+   {
+    "a": 6.028833333333324,
+    "b": 19.18162499999999,
+    "text": "The brass nipple goes in the tank valve. Then the regulator, with its arrow pointing away from the tank, and its knob hanging down. The gauge goes in one side. The brass plug goes in the other side."
+   },
+   {
+    "a": 19.601624999999984,
+    "b": 27.66404166666665,
+    "text": "In the open end, screw in a brass bushing, then the six foot hose. Leave some slack in it, so the shaking does not pull on the pipe."
+   }
+  ]
+ },
+ {
+  "id": "s08",
+  "title": "Start of the blue line",
+  "start": 175.99416666666664,
+  "dur": 14.661249999999995,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 5.014791666666678,
+    "text": "Move the tool chests. The blue line starts here, on the open studs."
+   },
+   {
+    "a": 5.434791666666655,
+    "b": 13.911249999999988,
+    "text": "The other end of the hose gets a second bushing. Then the black iron coupling, then the MaxLine fitting with the three quarter inch threads."
+   }
+  ]
+ },
+ {
+  "id": "s09",
+  "title": "How to make a MaxLine joint",
+  "start": 190.65541666666664,
+  "dur": 25.29729166666658,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 4.633791666666678,
+    "text": "Every MaxLine joint is made the same way. Cut the tube square."
+   },
+   {
+    "a": 5.053791666666655,
+    "b": 8.58908333333332,
+    "text": "Push in the bevel tool, and give it at least three full turns."
+   },
+   {
+    "a": 9.009083333333308,
+    "b": 11.162958333333307,
+    "text": "Slide on the nut, then the split ring."
+   },
+   {
+    "a": 11.582958333333295,
+    "b": 16.634124999999962,
+    "text": "Wet the fitting with soapy water, and push the tube on, all the way to the shoulder."
+   },
+   {
+    "a": 17.054124999999942,
+    "b": 22.76812499999994,
+    "text": "Tighten the nut by hand, and mark it. Then use a wrench, at least three quarters of a turn more."
+   },
+   {
+    "a": 23.18812499999993,
+    "b": 24.547291666666595,
+    "text": "No tape on this nut."
+   }
+  ]
+ },
+ {
+  "id": "s10",
+  "title": "Up the stud",
+  "start": 215.95270833333322,
+  "dur": 15.573041666666654,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 7.9384166666666784,
+    "text": "Run the tube along the studs, then up. Bend it by hand, in a wide, slow curve. If it kinks, cut that piece out."
+   },
+   {
+    "a": 8.35841666666667,
+    "b": 10.379500000000004,
+    "text": "Clip it at least every five feet."
+   },
+   {
+    "a": 10.799499999999995,
+    "b": 14.823041666666661,
+    "text": "At the top, bend it over the wall, and onto the side of a joist."
+   }
+  ]
+ },
+ {
+  "id": "s11",
+  "title": "Across the ceiling",
+  "start": 231.52574999999987,
+  "dur": 18.067125000000004,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 4.193041666666678,
+    "text": "Pick a joist that lands past the end of the garage door track."
+   },
+   {
+    "a": 4.613041666666675,
+    "b": 8.626583333333341,
+    "text": "The tube runs along the side of it, above the door and the opener."
+   },
+   {
+    "a": 9.04658333333333,
+    "b": 12.389249999999997,
+    "text": "Keep it off the wires, and move any tires that touch it."
+   },
+   {
+    "a": 12.809249999999992,
+    "b": 17.31712499999999,
+    "text": "Let it drop one to two inches on the way, so water runs to the far wall."
+   }
+  ]
+ },
+ {
+  "id": "s12",
+  "title": "Down the far wall",
+  "start": 249.59287499999988,
+  "dur": 5.770541666666674,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 5.020541666666678,
+    "text": "At the far wall, bend it down, and stop about five feet from the floor."
+   }
+  ]
+ },
+ {
+  "id": "s07",
+  "title": "Block three and the filters",
+  "start": 255.36341666666655,
+  "dur": 82.57250000000019,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 4.9888333333333446,
+    "text": "Now the three filters. They go here, at the end of the line, not at the tank."
+   },
+   {
+    "a": 5.4088333333333765,
+    "b": 15.449625000000044,
+    "text": "Air leaves the pump hot and wet. DeVilbiss says to put the filter at least 20 feet from the compressor. The air cools on the way, and drops its water first."
+   },
+   {
+    "a": 15.86962500000007,
+    "b": 25.817416666666738,
+    "text": "Put block three together on your table. The plug goes in the back, and the drain valve in the bottom. In the front goes the brass bushing with the three eighths hole."
+   },
+   {
+    "a": 26.237416666666746,
+    "b": 34.76175000000008,
+    "text": "Screw the stainless nipple into that bushing. Then turn the first filter onto the nipple. Now the block and the three filters are one piece."
+   },
+   {
+    "a": 35.18175000000011,
+    "b": 45.36233333333344,
+    "text": "Screw a board to the studs, and hang that piece on it, with the metal cups hanging straight down. Screw the block to a scrap of two by four, so it can not twist."
+   },
+   {
+    "a": 45.78233333333347,
+    "b": 50.47912500000014,
+    "text": "The blue tube goes in the top of the block. Water collects at the drain below."
+   },
+   {
+    "a": 50.89912500000017,
+    "b": 61.36750000000017,
+    "text": "The arrows follow the air. First the W 80, filter and regulator. Then the F M 86, fine filter. Then the L M 86, dryer."
+   },
+   {
+    "a": 61.787500000000165,
+    "b": 70.73412500000016,
+    "text": "Leave room below, so the cups can come off. On the dryer, put the small adapter, three eighths to one quarter. This is your clean, dry air."
+   },
+   {
+    "a": 71.15412500000016,
+    "b": 81.82250000000016,
+    "text": "Last, fill the dryer. Unlock its cup, and pull it down. Pour in the beads, to half an inch from the top, and keep them out of the center tube. Then lock the cup back on."
+   }
+  ]
+ },
+ {
+  "id": "s12b",
+  "title": "The tool outlet",
+  "start": 337.93591666666674,
+  "dur": 27.190750000000037,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 8.105208333333344,
+    "text": "Your document has a tool outlet by the compressor. It is tee one, a short drop, and block one, with a drain below."
+   },
+   {
+    "a": 8.525208333333353,
+    "b": 13.81750000000002,
+    "text": "Cut the line where the tee goes, bevel both ends, and make the joints the same way."
+   },
+   {
+    "a": 14.237500000000011,
+    "b": 21.614291666666677,
+    "text": "In the front, put a bushing, and a quick coupler. This air comes before the filters, so use it for tools, not for paint."
+   },
+   {
+    "a": 22.034291666666718,
+    "b": 26.44075000000005,
+    "text": "Leave tee two and block two in the box for now. You do not need them yet."
+   }
+  ]
+ },
+ {
+  "id": "s13",
+  "title": "The hose door",
+  "start": 365.1266666666668,
+  "dur": 29.45491666666669,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 6.943583333333344,
+    "text": "Next, the door for the hose. It goes out the side of the building, at the corner, beside the garage door."
+   },
+   {
+    "a": 7.363583333333338,
+    "b": 13.061625000000005,
+    "text": "Find the studs, and check both sides for wires. Your breaker panel is on that same end."
+   },
+   {
+    "a": 13.481625000000008,
+    "b": 16.271416666666674,
+    "text": "Drill one small hole first, and look outside."
+   },
+   {
+    "a": 16.69141666666667,
+    "b": 21.862083333333334,
+    "text": "Then cut an opening between two studs, just big enough for the hose end and your hand."
+   },
+   {
+    "a": 22.282083333333333,
+    "b": 28.704916666666666,
+    "text": "Frame it with scrap wood, seal the edges, and hang a flap outside, from the top, so rain runs off."
+   }
+  ]
+ },
+ {
+  "id": "s14",
+  "title": "The hose reel",
+  "start": 394.58158333333347,
+  "dur": 65.42287500000015,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 5.6631250000000115,
+    "text": "Now the reel. It goes inside, above the garage door, up between the joists."
+   },
+   {
+    "a": 6.083125000000052,
+    "b": 17.39304166666672,
+    "text": "Measure first. Unplug the opener, and run the door all the way up, by hand. Allow at least 21 inches for the reel. It must stay clear of the door, the track, and the opener."
+   },
+   {
+    "a": 17.81304166666672,
+    "b": 27.201500000000053,
+    "text": "Hang a strong shelf from the wall framing and the first joist, and bolt the reel to it. A reel this size weighs 30 pounds or more, so get help."
+   },
+   {
+    "a": 27.621500000000083,
+    "b": 37.81658333333341,
+    "text": "The yellow hose screws into the dryer adapter. It runs on wood pegs along the far wall, to the corner, and up to the reel. Hang the extra in a coil."
+   },
+   {
+    "a": 38.23658333333344,
+    "b": 47.406541666666776,
+    "text": "Put the brass plug fitting on the reel, and the brass coupler on the yellow hose. Use tape, then pipe sealant, on the threads. Then snap them together."
+   },
+   {
+    "a": 47.8265416666668,
+    "b": 54.34512500000013,
+    "text": "Round the edges of the hose door, and sand them smooth, so the reel hose can turn the corner, and not rub."
+   },
+   {
+    "a": 54.765125000000126,
+    "b": 59.71629166666679,
+    "text": "To paint, lift the cover, and pull out what you need. The reel clicks, and holds it there."
+   },
+   {
+    "a": 60.13629166666681,
+    "b": 64.67287500000015,
+    "text": "When you are done, give it a short pull, and walk it back in. Do not let it fly."
+   }
+  ]
+ },
+ {
+  "id": "s15",
+  "title": "First start",
+  "start": 460.0044583333336,
+  "dur": 24.761041666666756,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 7.602250000000011,
+    "text": "Now the first start. This compressor has never run, so the oil comes first. Forty ounces, to the full mark."
+   },
+   {
+    "a": 8.022250000000042,
+    "b": 12.465833333333375,
+    "text": "Take the parts bag off the pump. Close the tank valve, and close the drain."
+   },
+   {
+    "a": 12.88583333333338,
+    "b": 15.627250000000046,
+    "text": "Turn on the breaker, and set the lever to auto."
+   },
+   {
+    "a": 16.047250000000076,
+    "b": 24.011041666666742,
+    "text": "Check that the wheel turns the way its arrow points. Watch the gauge. It should stop by itself, at about 175."
+   }
+  ]
+ },
+ {
+  "id": "s16",
+  "title": "Air in the line",
+  "start": 484.7655000000004,
+  "dur": 34.265791666666644,
+  "caps": [
+   {
+    "a": 0.5500000000000114,
+    "b": 11.727458333333345,
+    "text": "Back off both knobs, the W 80, and the regulator. Slowly open the tank valve. Then turn the regulator up to 120, and push its knob in, to lock it."
+   },
+   {
+    "a": 12.147458333333361,
+    "b": 15.775166666666696,
+    "text": "Brush every joint with soapy water. Bubbles mean a leak."
+   },
+   {
+    "a": 16.195166666666694,
+    "b": 18.558625000000028,
+    "text": "Let the pressure out before you tighten anything."
+   },
+   {
+    "a": 18.978625000000022,
+    "b": 22.04241666666669,
+    "text": "Then set your paint gun pressure on the W 80."
+   },
+   {
+    "a": 22.462416666666684,
+    "b": 33.515791666666686,
+    "text": "One more test. With no air running, watch the regulator gauge for five minutes. If it climbs past 120, close the tank valve, and send the regulator back."
+   }
+  ]
+ },
+ {
+  "id": "s17",
+  "title": "Every time you paint",
+  "start": 519.031291666667,
+  "dur": 32.70295833333307,
+  "caps": [
+   {
+    "a": 0.5499999999999545,
+    "b": 4.662416666666621,
+    "text": "Every time you paint, first drain the tank, and drain the outlet block."
+   },
+   {
+    "a": 5.0824166666666315,
+    "b": 11.595791666666631,
+    "text": "Set the lever to auto, and open the tank valve. Check that the regulator reads 120."
+   },
+   {
+    "a": 12.015791666666587,
+    "b": 19.11483333333325,
+    "text": "Look at the beads in the dryer. When they turn from blue to pink, change them. In humid weather, that can happen fast."
+   },
+   {
+    "a": 19.534833333333268,
+    "b": 25.369374999999934,
+    "text": "Keep the paint fumes outside, away from the compressor. Its motor and its switch can spark."
+   },
+   {
+    "a": 25.789374999999836,
+    "b": 28.811624999999836,
+    "text": "And when you finish, close the tank valve, and turn it off."
+   },
+   {
+    "a": 29.23162499999978,
+    "b": 31.952958333333115,
+    "text": "That is your air system, from the tank, to the booth."
+   }
+  ]
+ }
+]

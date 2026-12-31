@@ -1,0 +1,11 @@
+frames/
+logs/
+seg/
+look/
+track.json
+voice.wav
+voice/*
+!voice/.gitkeep
+*.onnx
+*.bin
+__pycache__/
