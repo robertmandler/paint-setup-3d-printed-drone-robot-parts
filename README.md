@@ -8,9 +8,9 @@ compressor tank to the hose at the paint booth. The code that builds the film is
 
 Directed by Robert Mandler (Delia Distributing Inc). The code was written with Claude.
 
-[![The regulator at the tank valve, from the film](docs/regulator.jpg)](film/Paint_Setup_Shop_Air.mp4)
+[![The regulator at the tank valve, from the film](docs/regulator.jpg)](https://github.com/robertmandler/paint-setup-3d-printed-drone-robot-parts/raw/main/film/Paint_Setup_Shop_Air.mp4)
 
-**[Get the film](https://github.com/robertmandler/paint-setup-3d-printed-drone-robot-parts/raw/main/film/Paint_Setup_Shop_Air.mp4)** (MP4, 720p, 9 min 12 s, 57 MB)
+**[Download the film](https://github.com/robertmandler/paint-setup-3d-printed-drone-robot-parts/raw/main/film/Paint_Setup_Shop_Air.mp4)** (MP4, 720p, 9 min 12 s, 57 MB)
 
 > **Read this before you copy it.** This is one shop, with one set of parts. As of December 31, 2026
 > the system in the film has not been built or tested yet. The 3D shop was drawn from photographs, not
