@@ -12,7 +12,7 @@ let renderer;
 try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); }
 catch (e) { fail('This browser cannot show live 3D. The film below shows the same thing.'); throw e; }
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = .82;
-renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap; renderer.shadowMap.autoUpdate = false; // nothing in the shop moves, so shadows are drawn once
 const scene = new THREE.Scene(); scene.background = new THREE.Color('#dcdad3');
 const cam = new THREE.PerspectiveCamera(38, 1, .03, 260), ctl = new OrbitControls(cam, canvas);
 ctl.enableDamping = true; ctl.dampingFactor = .09; ctl.minDistance = .35; ctl.maxDistance = 75; ctl.maxPolarAngle = Math.PI * .56; ctl.zoomToCursor = true;
@@ -84,7 +84,7 @@ function go(s, jump) {
   $('#count').textContent = i ? i + ' of ' + (STOPS.length - 1) : 'Start here'; $('#jump').value = s.id; $('#prev').disabled = !i; $('#next').textContent = i === STOPS.length - 1 ? 'Back to start' : i ? 'Next' : 'Follow the air';
   history.replaceState(null, '', i ? '#' + s.id : location.pathname + location.search);
   for (const n in part) for (const o of part[n].m) { o.material.emissive.set('#000'); }
-  if (jump || still) { cam.position.copy(w.p); ctl.target.copy(w.c); fly = null; } else fly = { t: 0, p0: cam.position.clone(), c0: ctl.target.clone(), ...w, d: Math.min(1.9, .8 + cam.position.distanceTo(w.p) * .03) };
+  if (jump || still) { cam.position.copy(w.p); ctl.target.copy(w.c); fly = null; } else fly = { s: performance.now(), p0: cam.position.clone(), c0: ctl.target.clone(), ...w, d: Math.min(1.9, .8 + cam.position.distanceTo(w.p) * .03) };
   t0 = performance.now();
 }
 let t0 = 0, last = 0, seen = true; const sm = x => x * x * (3 - 2 * x);
@@ -92,16 +92,20 @@ function shop(on) { shopOn = on; for (const n of ['s_roof', 's_clutter', 's_carp
 function walls() { // a wall you are behind gets out of the way
   const p = cam.position, H = { s_side: p.x < .2, s_far: p.x > 19.8, s_back: p.z > 29.8, s_gable: p.z < -.1 && now.id !== 'hosedoor' }; for (const n in H) for (const o of set[n] || []) o.visible = !H[n];
   if (shopOn) for (const o of set.s_roof) o.visible = p.y < 8.2;
+  const k = [shopOn, shopOn && p.y < 8.2, ...Object.values(H)].join(); if (k !== shade) { shade = k; renderer.shadowMap.needsUpdate = true; }
 }
+let slow = 0, frames = 0, low = 0; // a slow machine gets a lighter picture
+function pace(ms) { if (ms > 400) return; frames++; slow += ms; if (frames < 25) return; const a = slow / frames; frames = slow = 0; if (a > 34 && low < 2) { low++; renderer.setPixelRatio(low === 1 ? Math.min(1, devicePixelRatio) : .7); dots.material.size = low === 1 ? 5.6 : 4.2; size(true); } }
+let shade = '';
 function tick(t) {
-  requestAnimationFrame(tick); if (!seen || document.hidden) { last = t; return; } const dt = Math.min(.05, (t - last) / 1000); last = t;
-  if (fly) { fly.t += dt / fly.d; const k = sm(Math.min(1, fly.t)); cam.position.lerpVectors(fly.p0, fly.p, k); ctl.target.lerpVectors(fly.c0, fly.c, k); if (fly.t >= 1) fly = null; }
+  requestAnimationFrame(tick); if (!seen || document.hidden) { last = t; return; } pace(t - last); last = t;
+  if (fly) { const u = Math.min(1, (performance.now() - fly.s) / 1000 / fly.d), k = sm(u); cam.position.lerpVectors(fly.p0, fly.p, k); ctl.target.lerpVectors(fly.c0, fly.c, k); if (u >= 1) fly = null; }
   ctl.update(); walls();
   if (now.id !== 'overview') { const q = (t - t0) / 1000, k = still ? .06 : .03 + .5 * Math.exp(-q / 1.1) * (.5 + .5 * Math.cos(q * 7)); for (const o of part[now.id].m) o.material.emissive.setRGB(1 * k, .62 * k, .04 * k); }
   dots.visible = flowOn; if (flowOn && !still) move(t / 1000);
   renderer.render(scene, cam);
 }
-function size() { const r = box.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); cam.aspect = r.width / r.height; cam.updateProjectionMatrix(); if (ready && !fly) { const w = where(now); cam.position.copy(w.p); ctl.target.copy(w.c); } }
+function size(keep) { const r = box.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); cam.aspect = r.width / r.height; cam.updateProjectionMatrix(); if (ready && !fly && !keep) { const w = where(now); cam.position.copy(w.p); ctl.target.copy(w.c); } }
 let lw = 0; new ResizeObserver(() => { const w = box.clientWidth + box.clientHeight * 1e-4; if (Math.abs(w - lw) > .001) { lw = w; size(); } }).observe(box); size();
 new IntersectionObserver(e => seen = e[0].isIntersecting).observe(box);
 // ---- tap
@@ -122,6 +126,6 @@ $('#jump').append(...STOPS.map(s => new Option(s.name, s.id))); $('#jump').oncha
 $('#next').onclick = () => ready && step(1); $('#prev').onclick = () => ready && step(-1); $('#home').onclick = () => ready && go(STOPS[0]);
 $('#flow').onclick = e => { flowOn = !flowOn; e.currentTarget.setAttribute('aria-pressed', flowOn); }; $('#roof').onclick = e => { shop(!shopOn); e.currentTarget.setAttribute('aria-pressed', shopOn); };
 addEventListener('keydown', e => { if (!ready || /SELECT|INPUT|VIDEO|TEXTAREA/.test(e.target.tagName)) return; if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
-window.__shop = { get dots() { return dots; }, scene, cam, go: id => go(STOPS.find(s => s.id === id), true), STOPS, get ready() { return ready; }, part, renderer };
+window.__shop = { get low() { return low; }, get flying() { return !!fly; }, get dots() { return dots; }, scene, cam, go: id => go(STOPS.find(s => s.id === id), true), STOPS, get ready() { return ready; }, part, renderer };
 // ---- film chapters
 const film = $('#film'); document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { const f = () => { film.currentTime = +b.dataset.t; film.play().catch(() => {}); }; film.readyState ? f() : (film.addEventListener('loadedmetadata', f, { once: true }), film.load()); film.scrollIntoView({ block: 'center', behavior: still ? 'auto' : 'smooth' }); });
