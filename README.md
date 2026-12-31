@@ -8,9 +8,17 @@ compressor tank to the hose at the paint booth. The code that builds the film is
 
 Directed by Robert Mandler (Delia Distributing Inc). The code was written with Claude.
 
-[![The regulator at the tank valve, from the film](docs/regulator.jpg)](https://github.com/robertmandler/paint-setup-3d-printed-drone-robot-parts/raw/main/film/Paint_Setup_Shop_Air.mp4)
+## [Open the live 3D shop](https://robertmandler.github.io/paint-setup-3d-printed-drone-robot-parts/)
 
-**[Download the film](https://github.com/robertmandler/paint-setup-3d-printed-drone-robot-parts/raw/main/film/Paint_Setup_Shop_Air.mp4)** (MP4, 720p, 9 min 12 s, 57 MB)
+[![The shop air system in live 3D: tank, blue line, filters, yellow hose and reel](docs/live-3d.jpg)](https://robertmandler.github.io/paint-setup-3d-printed-drone-robot-parts/)
+
+It runs in the browser, on a phone or a computer. Turn it, tap a part to see what it is, or press
+**Follow the air** to go from the tank to the paint gun one stop at a time. The film plays on the same page.
+
+**[Watch the film](https://robertmandler.github.io/paint-setup-3d-printed-drone-robot-parts/#film)** or
+[download it](https://github.com/robertmandler/paint-setup-3d-printed-drone-robot-parts/raw/main/film/Paint_Setup_Shop_Air.mp4) (MP4, 720p, 9 min 12 s, 57 MB)
+
+![The regulator at the tank valve, from the film](docs/regulator.jpg)
 
 > **Read this before you copy it.** This is one shop, with one set of parts. As of December 31, 2026
 > the system in the film has not been built or tested yet. The 3D shop was drawn from photographs, not
@@ -82,6 +90,8 @@ that way, and the film says so too.
 | `run.py`, `farm.py` | Run Blender: test pictures, label positions, then every frame |
 | `compose.py` | Adds labels and captions, places the real photos, joins picture and voice |
 | `photos/`, `tex/` | Photographs of the shop, and surfaces cut from them |
+| `export3d.py` | Takes the finished shop out of `scene.py` as a model with every part named |
+| `index.html`, `viewer/` | The live 3D page. Uses three.js. Part names and notes are in `viewer/src/parts.js` |
 
 The voice is made first and the picture is timed to it, so changing one sentence only re-draws the
 shots it touches.
@@ -96,6 +106,15 @@ set FPS=24
 python run.py track C:/full/path/to/track.json
 python farm.py                     # draws every frame into frames/
 python compose.py make film.mp4
+```
+
+To rebuild the live page after a change:
+
+```
+blender -b --factory-startup -P export3d.py -- OUT_FOLDER
+npx @gltf-transform/cli meshopt OUT_FOLDER/shop_raw.glb viewer/shop.glb --level medium
+npm i three esbuild
+npx esbuild viewer/src/main.js --bundle --minify --format=iife --outfile=viewer/viewer.js
 ```
 
 The Blender path in `run.py` and `farm.py`, and the Windows fonts in `compose.py`, are set for the
